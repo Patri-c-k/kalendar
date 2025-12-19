@@ -1,0 +1,94 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.5 Chrome/134.0.6998.205 Electron/35.3.0 Safari/537.36" version="27.0.5">
+  <diagram name="Страница — 1" id="TKgTaRwDS7WfR5XXiTtx">
+    <mxGraphModel dx="947" dy="656" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="S4FZOS57s6sOevpi-6F8-1" value="Пользователь" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="220" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-2" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="95" y="570" as="sourcePoint" />
+            <mxPoint x="94.68" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-3" value="Календарь" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-4" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="300" y="570" as="sourcePoint" />
+            <mxPoint x="300" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-5" value="" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="-2.5" y="392.5" width="195" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-6" value="" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="240" y="355" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-7" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.691;exitY=1.002;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitPerimeter=0;" edge="1" parent="1" source="S4FZOS57s6sOevpi-6F8-5" target="S4FZOS57s6sOevpi-6F8-6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="340" y="450" as="sourcePoint" />
+            <mxPoint x="390" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-8" value="1открыл календарь" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="130" y="355" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-10" value="День" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-11" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="480" y="570" as="sourcePoint" />
+            <mxPoint x="480" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-12" value="" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="420" y="355" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-13" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="S4FZOS57s6sOevpi-6F8-6" target="S4FZOS57s6sOevpi-6F8-12">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="380" as="sourcePoint" />
+            <mxPoint x="475" y="379.58" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-14" value="2:выбрал день" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="320" y="355" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-15" value="Задание" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="610" y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-16" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="669.58" y="570" as="sourcePoint" />
+            <mxPoint x="669.58" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-18" value="" style="rounded=0;whiteSpace=wrap;html=1;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="563.75" y="408.75" width="220" height="42.5" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-20" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.716;entryY=-0.006;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryPerimeter=0;" edge="1" parent="1" source="S4FZOS57s6sOevpi-6F8-12" target="S4FZOS57s6sOevpi-6F8-18">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="379.81" as="sourcePoint" />
+            <mxPoint x="640" y="379.81" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-21" value="3:выполнил задание" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="510" y="355" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-22" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.173;entryY=0.962;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;" edge="1" parent="1" target="S4FZOS57s6sOevpi-6F8-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="653" y="485" as="sourcePoint" />
+            <mxPoint x="350" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S4FZOS57s6sOevpi-6F8-23" value="4: пройденный день" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="520" y="451.25" width="130" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
